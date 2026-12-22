@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:10:54-08:00",
+  "generated_at": "2026-12-22T06:13:20-08:00",
   "window_start": "2026-12-21",
   "window_end": "2027-01-04",
   "weeks": 2,
@@ -19,6 +19,54 @@
       "source": "peninsula_community_center"
     },
     {
+      "venue": "Red Morton Community Center",
+      "start": "2026-12-21T12:00-08:00",
+      "end": "2026-12-21T18:45-08:00",
+      "activity": "Drop-In Basketball (Full Gym)",
+      "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
+      "lat": null,
+      "lon": null,
+      "cost": "$5 adult / $1 youth/teen/senior",
+      "notes": "Full gym: both Court 1 and Court 2 are open. 12:00 PM\u20136:45 PM. Drop-in; subject to change for rentals or programs.",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102466/536?curm=12&cury=2026&widgetId=2570",
+      "courts": [
+        {
+          "name": "Court 1",
+          "windows": [
+            "12:00 PM\u20136:45 PM"
+          ]
+        },
+        {
+          "name": "Court 2",
+          "windows": [
+            "12:00 PM\u20136:45 PM"
+          ]
+        }
+      ],
+      "source": "red_morton_community_center"
+    },
+    {
+      "venue": "Red Morton Community Center",
+      "start": "2026-12-22T08:30-08:00",
+      "end": "2026-12-22T14:30-08:00",
+      "activity": "Drop-In Basketball (Half Gym)",
+      "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
+      "lat": null,
+      "lon": null,
+      "cost": "$5 adult / $1 youth/teen/senior",
+      "notes": "Half gym: only Court 1 is open. 8:30 AM\u20132:30 PM. Drop-in; subject to change for rentals or programs.",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102497/536?curm=12&cury=2026&widgetId=2570",
+      "courts": [
+        {
+          "name": "Court 1",
+          "windows": [
+            "8:30 AM\u20132:30 PM"
+          ]
+        }
+      ],
+      "source": "red_morton_community_center"
+    },
+    {
       "venue": "Peninsula Community Center",
       "start": "2026-12-22T11:00-08:00",
       "end": "2026-12-22T18:00-08:00",
@@ -33,21 +81,42 @@
       "source": "peninsula_community_center"
     },
     {
+      "venue": "The Armory",
+      "start": "2026-12-22T16:00-08:00",
+      "end": "2026-12-22T20:00-08:00",
+      "activity": "Drop-In Basketball",
+      "address": "The Armory, 939 Valota Road Redwood City, California 94061",
+      "lat": null,
+      "lon": null,
+      "cost": "$5 adult / $1 youth/teen/senior",
+      "notes": "The single Armory court is open. 4:00 PM\u20138:00 PM. Drop-in; subject to change for rentals or programs.",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102552/536?curm=12&cury=2026&widgetId=2570",
+      "courts": [
+        {
+          "name": "Court 1",
+          "windows": [
+            "4:00 PM\u20138:00 PM"
+          ]
+        }
+      ],
+      "source": "red_morton_community_center"
+    },
+    {
       "venue": "Red Morton Community Center",
-      "start": "2026-12-23T10:00-08:00",
+      "start": "2026-12-23T08:30-08:00",
       "end": "2026-12-23T14:30-08:00",
       "activity": "Drop-In Basketball (Half Gym)",
       "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
       "lat": null,
       "lon": null,
       "cost": "$5 adult / $1 youth/teen/senior",
-      "notes": "Half gym: only Court 1 is open. 10:00 AM\u20132:30 PM. Drop-in; subject to change for rentals or programs.",
+      "notes": "Half gym: only Court 1 is open. 8:30 AM\u20132:30 PM. Drop-in; subject to change for rentals or programs.",
       "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102497/536?curm=12&cury=2026&widgetId=2570",
       "courts": [
         {
           "name": "Court 1",
           "windows": [
-            "10:00 AM\u20132:30 PM"
+            "8:30 AM\u20132:30 PM"
           ]
         }
       ],
@@ -77,7 +146,7 @@
       "lon": null,
       "cost": "$5 adult / $1 youth/teen/senior",
       "notes": "Full gym: both Court 1 and Court 2 are open. 2:30 PM\u20134:45 PM. Drop-in; subject to change for rentals or programs.",
-      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102467/536?curm=12&cury=2026&widgetId=2570",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102466/536?curm=12&cury=2026&widgetId=2570",
       "courts": [
         {
           "name": "Court 1",
@@ -207,6 +276,27 @@
       "source": "peninsula_community_center"
     },
     {
+      "venue": "Red Morton Community Center",
+      "start": "2026-12-28T08:30-08:00",
+      "end": "2026-12-28T14:30-08:00",
+      "activity": "Drop-In Basketball (Half Gym)",
+      "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
+      "lat": null,
+      "lon": null,
+      "cost": "$5 adult / $1 youth/teen/senior",
+      "notes": "Half gym: only Court 1 is open. 8:30 AM\u20132:30 PM. Drop-in; subject to change for rentals or programs.",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102497/536?curm=12&cury=2026&widgetId=2570",
+      "courts": [
+        {
+          "name": "Court 1",
+          "windows": [
+            "8:30 AM\u20132:30 PM"
+          ]
+        }
+      ],
+      "source": "red_morton_community_center"
+    },
+    {
       "venue": "Peninsula Community Center",
       "start": "2026-12-28T11:00-08:00",
       "end": "2026-12-28T14:00-08:00",
@@ -230,7 +320,7 @@
       "lon": null,
       "cost": "$5 adult / $1 youth/teen/senior",
       "notes": "Full gym: both Court 1 and Court 2 are open. 2:30 PM\u20136:45 PM. Drop-in; subject to change for rentals or programs.",
-      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102467/536?curm=12&cury=2026&widgetId=2570",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102466/536?curm=12&cury=2026&widgetId=2570",
       "courts": [
         {
           "name": "Court 1",
@@ -257,7 +347,7 @@
       "lon": null,
       "cost": "$5 adult / $1 youth/teen/senior",
       "notes": "The single Armory court is open. 4:00 PM\u20138:00 PM. Drop-in; subject to change for rentals or programs.",
-      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102556/536?curm=12&cury=2026&widgetId=2570",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102552/536?curm=12&cury=2026&widgetId=2570",
       "courts": [
         {
           "name": "Court 1",
@@ -271,19 +361,19 @@
     {
       "venue": "Red Morton Community Center",
       "start": "2026-12-29T08:30-08:00",
-      "end": "2026-12-29T10:00-08:00",
+      "end": "2026-12-29T14:30-08:00",
       "activity": "Drop-In Basketball (Half Gym)",
       "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
       "lat": null,
       "lon": null,
       "cost": "$5 adult / $1 youth/teen/senior",
-      "notes": "Half gym: only Court 1 is open. 8:30 AM\u201310:00 AM. Drop-in; subject to change for rentals or programs.",
+      "notes": "Half gym: only Court 1 is open. 8:30 AM\u20132:30 PM. Drop-in; subject to change for rentals or programs.",
       "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102497/536?curm=12&cury=2026&widgetId=2570",
       "courts": [
         {
           "name": "Court 1",
           "windows": [
-            "8:30 AM\u201310:00 AM"
+            "8:30 AM\u20132:30 PM"
           ]
         }
       ],
@@ -304,21 +394,42 @@
       "source": "peninsula_community_center"
     },
     {
+      "venue": "The Armory",
+      "start": "2026-12-29T16:00-08:00",
+      "end": "2026-12-29T20:00-08:00",
+      "activity": "Drop-In Basketball",
+      "address": "The Armory, 939 Valota Road Redwood City, California 94061",
+      "lat": null,
+      "lon": null,
+      "cost": "$5 adult / $1 youth/teen/senior",
+      "notes": "The single Armory court is open. 4:00 PM\u20138:00 PM. Drop-in; subject to change for rentals or programs.",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102552/536?curm=12&cury=2026&widgetId=2570",
+      "courts": [
+        {
+          "name": "Court 1",
+          "windows": [
+            "4:00 PM\u20138:00 PM"
+          ]
+        }
+      ],
+      "source": "red_morton_community_center"
+    },
+    {
       "venue": "Red Morton Community Center",
-      "start": "2026-12-30T10:00-08:00",
+      "start": "2026-12-30T08:30-08:00",
       "end": "2026-12-30T14:30-08:00",
       "activity": "Drop-In Basketball (Half Gym)",
       "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
       "lat": null,
       "lon": null,
       "cost": "$5 adult / $1 youth/teen/senior",
-      "notes": "Half gym: only Court 1 is open. 10:00 AM\u20132:30 PM. Drop-in; subject to change for rentals or programs.",
+      "notes": "Half gym: only Court 1 is open. 8:30 AM\u20132:30 PM. Drop-in; subject to change for rentals or programs.",
       "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102497/536?curm=12&cury=2026&widgetId=2570",
       "courts": [
         {
           "name": "Court 1",
           "windows": [
-            "10:00 AM\u20132:30 PM"
+            "8:30 AM\u20132:30 PM"
           ]
         }
       ],
@@ -337,6 +448,33 @@
       "source_event_url": "https://clients.mindbodyonline.com/classic/mainclass?studioid=782582&tabID=109",
       "courts": null,
       "source": "peninsula_community_center"
+    },
+    {
+      "venue": "Red Morton Community Center",
+      "start": "2026-12-30T14:30-08:00",
+      "end": "2026-12-30T18:45-08:00",
+      "activity": "Drop-In Basketball (Full Gym)",
+      "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
+      "lat": null,
+      "lon": null,
+      "cost": "$5 adult / $1 youth/teen/senior",
+      "notes": "Full gym: both Court 1 and Court 2 are open. 2:30 PM\u20136:45 PM. Drop-in; subject to change for rentals or programs.",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102466/536?curm=12&cury=2026&widgetId=2570",
+      "courts": [
+        {
+          "name": "Court 1",
+          "windows": [
+            "2:30 PM\u20136:45 PM"
+          ]
+        },
+        {
+          "name": "Court 2",
+          "windows": [
+            "2:30 PM\u20136:45 PM"
+          ]
+        }
+      ],
+      "source": "red_morton_community_center"
     },
     {
       "venue": "Peninsula Community Center",
@@ -379,6 +517,27 @@
       "source_event_url": "https://clients.mindbodyonline.com/classic/mainclass?studioid=782582&tabID=109",
       "courts": null,
       "source": "peninsula_community_center"
+    },
+    {
+      "venue": "Red Morton Community Center",
+      "start": "2027-01-02T08:00-08:00",
+      "end": "2027-01-02T16:45-08:00",
+      "activity": "Drop-In Basketball (Half Gym)",
+      "address": "Red Morton Community Center, 1120 Roosevelt Ave Redwood City, California 94061",
+      "lat": null,
+      "lon": null,
+      "cost": "$5 adult / $1 youth/teen/senior",
+      "notes": "Half gym: only Court 1 is open. 8:00 AM\u20134:45 PM. Drop-in; subject to change for rentals or programs.",
+      "source_event_url": "https://www.redwoodcity.org/Home/Components/Calendar/Event/102497/536?curm=12&cury=2026&widgetId=2570",
+      "courts": [
+        {
+          "name": "Court 1",
+          "windows": [
+            "8:00 AM\u20134:45 PM"
+          ]
+        }
+      ],
+      "source": "red_morton_community_center"
     },
     {
       "venue": "Peninsula Community Center",
